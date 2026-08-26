@@ -43,16 +43,24 @@ définitivement.
   l'activez. La vérification est faite par Android ; l'application reçoit
   seulement « c'est bon » ou « ce n'est pas bon ». Elle ne voit jamais votre
   empreinte, et rien de biométrique n'est stocké par KipitHome.
-- **Accès aux photos** — choisir une image déjà présente sur votre téléphone
-  pour l'attacher à un équipement ou à une facture. L'application lit le
-  fichier que *vous* désignez, en fait une copie dans son espace privé, et ne
-  parcourt rien d'autre.
+- **Stockage, sur Android 12 et antérieurs uniquement** — un reliquat des
+  bibliothèques de sélection de fichiers, pour les versions d'Android qui
+  n'avaient pas encore de sélecteur système. À partir d'Android 13, elle
+  n'est plus demandée du tout.
 
-Deux autres autorisations apparaissent dans la fiche du magasin — accès aux
-vidéos et aux fichiers audio. Elles arrivent avec la bibliothèque Android de
-sélection de fichiers, la même qui sert à choisir une photo. Elles sont
-**déclarées, pas utilisées** : KipitHome ne lit ni vidéo ni son, et n'a nulle
-part où les mettre.
+KipitHome ne demande **aucun accès à votre photothèque**. C'est une
+distinction qui compte : une telle autorisation permettrait de parcourir vos
+photos quand bon nous semble, sans que vous le sachiez.
+
+Ce n'est pas ce qui se passe. Quand vous ajoutez une photo, une facture ou un
+PDF, c'est le sélecteur d'Android — une application du système, pas la nôtre —
+qui s'ouvre. Vous y désignez un fichier, et Android nous en donne l'accès, à
+celui-là seulement, le temps de le copier dans l'espace privé de
+l'application. Nous ne voyons jamais le reste.
+
+C'est aussi pourquoi l'autorisation « appareil photo » n'apparaît pas :
+photographier un ticket ouvre l'appareil photo du système, qui nous renvoie
+l'image.
 
 ## Ce que l'application ne fait pas
 
