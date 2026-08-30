@@ -4,7 +4,7 @@ title: Politique de confidentialite - KipitHome
 
 # Politique de confidentialité de KipitHome
 
-**Dernière mise à jour : 26 août 2026**
+**Dernière mise à jour : 28 août 2026**
 **Éditeur : Youkar.** Contact : YoukarC@hotmail.com
 
 > Ce texte décrit fidèlement ce que fait l'application. Ce n'est pas un avis
@@ -127,13 +127,13 @@ l'application, sans nous écrire et sans délai :
 Nous ne détenons aucune copie de vos données : nous ne pourrions ni vous les
 communiquer, ni les supprimer à votre place, faute de les avoir.
 
-## Le contenu légal affiché
+## Les fiches d'entretien
 
-KipitHome affiche des obligations d'entretien confrontées à des sources
-officielles belges et françaises, avec la date de cette vérification. Une
-partie des rappels ne sont pas des obligations mais des usages d'entretien :
-ils ne citent aucune source, et l'application le signale sur la fiche
-concernée.
+KipitHome propose des fiches d'entretien — des suggestions, dont vous
+choisissez la fréquence. Quand un sujet est encadré par la réglementation,
+la fiche renvoie vers la source officielle belge ou française, avec la date
+à laquelle ce lien a été vérifié. L'application ne calcule ni obligation ni
+échéance légale, et ne représente aucune administration.
 
 Ce contenu peut comporter des erreurs ou avoir changé. En cas de doute, c'est
 la source officielle qui fait foi. KipitHome n'est pas un conseil juridique.
